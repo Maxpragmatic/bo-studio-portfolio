@@ -1,0 +1,52 @@
+.Header {
+  background-color: transparent;
+  padding: 20px 40px;
+  text-align: left;
+  box-shadow: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.Header .header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.Header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #fff; /* Changed to white for dark theme */
+  font-weight: 500;
+}
+
+.Header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.Header nav li {
+  margin-left: 30px;
+}
+
+.Header nav a {
+  text-decoration: none;
+  color: #fff; /* Changed to white for dark theme */
+  font-weight: normal;
+  font-size: 1.1em;
+  text-transform: uppercase;
+}
+
+.Header nav a:hover {
+  color: #aaa; /* Adjusted hover color for dark theme */
+}

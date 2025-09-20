@@ -1,0 +1,26 @@
+.Hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: transparent; /* Changed to transparent for dark theme */
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero-content h1 {
+  font-size: 15em;
+  margin: 0;
+  line-height: 0.8;
+  color: #fff; /* Changed to white for dark theme */
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 1.5em;
+  margin-top: 20px;
+  color: #fff; /* Changed to white for dark theme */
+  text-transform: uppercase;
+  letter-spacing: 0.5em;
+}

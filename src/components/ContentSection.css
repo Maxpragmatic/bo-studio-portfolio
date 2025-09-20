@@ -1,0 +1,27 @@
+.ContentSection {
+  padding: 100px 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(0.07, 0.07, 0.08, 1); /* Darker border for dark theme */
+  background-color: transparent; /* Changed to transparent for dark theme */
+  color: #fff; /* Changed to white for dark theme */
+}
+
+.ContentSection:last-child {
+  border-bottom: none;
+}
+
+.ContentSection h2 {
+  font-size: 3em;
+  margin-bottom: 40px;
+  color: #fff; /* Changed to white for dark theme */
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.ContentSection p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #ccc; /* Lighter grey for paragraph text in dark theme */
+  max-width: 900px;
+  margin: 0 auto;
+}

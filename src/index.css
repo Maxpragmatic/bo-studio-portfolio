@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, rgba(0.07, 0.07, 0.05, 1) 0%, rgba(0.11, 0.1, 0.08, 1) 100%); /* Dark gradient background from Figma JSON */
+  color: #fff; /* Default text color set to white for dark theme */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+html {
+  scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+}
+
+/* Basic reset for consistency */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

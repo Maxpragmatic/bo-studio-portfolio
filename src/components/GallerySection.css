@@ -1,0 +1,85 @@
+.GallerySection {
+  padding: 60px 0;
+  text-align: center;
+  color: #fff;
+}
+
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1113.59px;
+  margin: 0 auto 40px auto;
+  padding: 0 20px;
+  border-bottom: 1px solid rgba(0.07, 0.07, 0.08, 1);
+  height: 60px;
+}
+
+.gallery-header .label-left,
+.gallery-header .label-right {
+  color: rgba(0.36, 0.36, 0.37, 1);
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border: 1px solid rgba(0.07, 0.07, 0.08, 1);
+  border-radius: 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1113.59px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.gallery-item {
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  height: 221.31px;
+}
+
+.gallery-item .image-placeholder {
+  width: 100%;
+  height: 129.23px; /* Adjust height based on Figma */
+  background-color: rgba(0.96, 0.96, 0.96, 1); /* Placeholder color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8em;
+  color: #666;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-item .item-details {
+  padding: 12px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: #fff;
+}
+
+.gallery-item .item-title {
+  text-transform: uppercase;
+}
+
+.gallery-item .item-number {
+  opacity: 0.7;
+}
+
+/* Specific item adjustments for height based on Figma JSON */
+.gallery-item:nth-child(2) .image-placeholder { height: 199.31px; }
+.gallery-item:nth-child(3) .image-placeholder { height: 152.23px; }
+.gallery-item:nth-child(4) .image-placeholder { height: 129.41px; }
+.gallery-item:nth-child(5) .image-placeholder { height: 129.52px; }
+.gallery-item:nth-child(6) .image-placeholder { height: 129.53px; }
+.gallery-item:nth-child(7) .image-placeholder { height: 129.45px; }
+.gallery-item:nth-child(8) .image-placeholder { height: 129.70px; }
+.gallery-item:nth-child(9) .image-placeholder { height: 129.48px; }

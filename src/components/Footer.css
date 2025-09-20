@@ -1,0 +1,11 @@
+.Footer {
+  background-color: transparent;
+  color: #fff; /* Changed to white for dark theme */
+  padding: 50px 20px;
+  text-align: center;
+  font-size: 1em;
+}
+
+.Footer p {
+  margin: 0;
+}
